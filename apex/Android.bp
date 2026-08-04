@@ -43,6 +43,7 @@ apex {
         "Android-Apache-2.0",
         "opensourcerequest",
     ],
+    compile_multilib: "both",
     native_shared_libs: [
         "libVkLayer_khronos_validation",
     ],
