@@ -47,4 +47,13 @@ apex {
     native_shared_libs: [
         "libVkLayer_khronos_validation",
     ],
+    prebuilts: [
+        "graphics-linker-config",
+    ],
+}
+
+linker_config {
+    name: "graphics-linker-config",
+    src: "linker.config.json",
+    installable: false,
 }
